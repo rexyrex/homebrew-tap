@@ -1,6 +1,6 @@
 cask "rex-boing-remote" do
-  version "0.4.0"
-  sha256 "31f56ff85e9b0f96ef1bd0e53e1dc3e2353cea27289acb16f248cf23e805bb22"
+  version "0.4.1"
+  sha256 "041eca680c27dda11116eba9f16bd9205604dbb2a88f92d6073e8ab67934ef02"
 
   url "https://github.com/rexyrex/Rex-Boing-Remote/releases/download/v#{version}/Rex.Boing.Remote.zip"
   name "Rex Boing Remote"
