@@ -1,6 +1,6 @@
 cask "rex-boing" do
-  version "1.6.0"
-  sha256 "4826056e1e34766da8b83cbc92ed06f763299ce4cffbda0d078b9decbd00ebdf"
+  version "1.6.1"
+  sha256 "7432009258ca898a7ca2fa1865086c80789b9cb96e5a7e76c2daa650891bf242"
 
   url "https://github.com/rexyrex/Rex-Boing/releases/download/v#{version}/Rex.Boing.zip"
   name "Rex Boing"
